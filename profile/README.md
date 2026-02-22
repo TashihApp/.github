@@ -10,7 +10,7 @@
 
 ---
 
-**Tashih** (تصحيح — "correction/proofreading" in Ottoman Turkish) is a native macOS application that analyzes, corrects, and enhances Turkish prose using locally-running large language models. All processing happens entirely on-device — no text ever leaves your Mac. Privacy-first by design.
+**Tashih** ("correction/proofreading" in Turkish) is a native macOS application that analyzes, corrects, and enhances Turkish prose using locally-running large language models. All processing happens entirely on-device — no text ever leaves your Mac. Privacy-first by design.
 
 ## Architecture
 
